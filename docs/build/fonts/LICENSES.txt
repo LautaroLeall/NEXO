@@ -1,0 +1,4 @@
+Plus Jakarta Sans (c) The Plus Jakarta Sans Project Authors - SIL Open Font License 1.1
+Inter (c) The Inter Project Authors - SIL Open Font License 1.1
+DejaVu fonts - Bitstream Vera / DejaVu license (libre)
+Las instancias estaticas se generaron a partir de las fuentes variables de Google Fonts.
